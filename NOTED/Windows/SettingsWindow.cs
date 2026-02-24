@@ -64,6 +64,7 @@ namespace NOTED.Windows
 
         public override void OnClose()
         {
+            Settings.Save(Settings);
             SelectedDuty = null;
             SelectedNote = null;
         }

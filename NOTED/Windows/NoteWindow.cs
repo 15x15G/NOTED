@@ -51,9 +51,7 @@ namespace NOTED.Windows
 
             text = text.Replace("%", "%%");
 
-            ImGui.PushTextWrapPos(ImGui.GetWindowWidth());
             ImGui.TextWrapped(text);
-            ImGui.PopTextWrapPos();
 
             if (ImGui.IsWindowHovered() || ImGui.IsItemHovered())
             {

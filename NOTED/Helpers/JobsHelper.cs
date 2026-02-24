@@ -156,76 +156,76 @@ namespace NOTED.Helpers
 
         public static Dictionary<JobRoles, string> RoleNames = new Dictionary<JobRoles, string>()
         {
-            [JobRoles.Tank] = "Tank",
-            [JobRoles.Healer] = "Healer",
-            [JobRoles.DPSMelee] = "Melee",
-            [JobRoles.DPSRanged] = "Ranged",
-            [JobRoles.DPSCaster] = "Caster",
-            [JobRoles.Crafter] = "Crafter",
-            [JobRoles.Gatherer] = "Gatherer",
-            [JobRoles.Unknown] = "Unknown"
+            [JobRoles.Tank] = "Tank/坦克",
+            [JobRoles.Healer] = "Healer/治疗 ",
+            [JobRoles.DPSMelee] = "Melee/近战",
+            [JobRoles.DPSRanged] = "Ranged/远敏",
+            [JobRoles.DPSCaster] = "Caster/远法",
+            [JobRoles.Crafter] = "Crafter/制作",
+            [JobRoles.Gatherer] = "Gatherer/采集",
+            [JobRoles.Unknown] = "Unknown/未知"
         };
 
         public static Dictionary<uint, string> JobNames = new Dictionary<uint, string>()
         {
-            [JobIDs.ACN] = "ACN",
-            [JobIDs.ALC] = "ALC",
-            [JobIDs.ARC] = "ARC",
-            [JobIDs.ARM] = "ARM",
-            [JobIDs.AST] = "AST",
+            [JobIDs.ACN] = "ACN/秘术师",
+            [JobIDs.ALC] = "ALC/炼金术士",
+            [JobIDs.ARC] = "ARC/弓箭手",
+            [JobIDs.ARM] = "ARM/铸甲匠",
+            [JobIDs.AST] = "AST/占星术士",
 
-            [JobIDs.BLM] = "BLM",
-            [JobIDs.BLU] = "BLU",
-            [JobIDs.BRD] = "BRD",
-            [JobIDs.BSM] = "BSM",
-            [JobIDs.BOT] = "BOT",
+            [JobIDs.BLM] = "BLM/黑魔法师",
+            [JobIDs.BLU] = "BLU/青魔法师",
+            [JobIDs.BRD] = "BRD/吟游诗人",
+            [JobIDs.BSM] = "BSM/锻铁匠",
+            [JobIDs.BOT] = "BOT/园艺工",
 
-            [JobIDs.CNJ] = "CNJ",
-            [JobIDs.CRP] = "CRP",
-            [JobIDs.CUL] = "CUL",
+            [JobIDs.CNJ] = "CNJ/幻术师",
+            [JobIDs.CRP] = "CRP/刻木匠",
+            [JobIDs.CUL] = "CUL/烹调师",
 
-            [JobIDs.DNC] = "DNC",
-            [JobIDs.DRG] = "DRG",
-            [JobIDs.DRK] = "DRK",
+            [JobIDs.DNC] = "DNC/舞者",
+            [JobIDs.DRG] = "DRG/龙骑士",
+            [JobIDs.DRK] = "DRK/暗黑骑士",
 
-            [JobIDs.FSH] = "FSH",
+            [JobIDs.FSH] = "FSH/捕鱼人",
 
-            [JobIDs.GLA] = "GLA",
-            [JobIDs.GNB] = "GNB",
-            [JobIDs.GSM] = "GSM",
+            [JobIDs.GLA] = "GLA/剑术师",
+            [JobIDs.GNB] = "GNB/绝枪战士",
+            [JobIDs.GSM] = "GSM/雕金匠",
 
-            [JobIDs.MRD] = "MRD",
-            [JobIDs.PLD] = "PLD",
-            [JobIDs.WAR] = "WAR",
+            [JobIDs.MRD] = "MRD/斧术士",
+            [JobIDs.PLD] = "PLD/骑士",
+            [JobIDs.WAR] = "WAR/战士",
 
-            [JobIDs.LNC] = "LNC",
-            [JobIDs.LTW] = "LTW",
+            [JobIDs.LNC] = "LNC/枪术师",
+            [JobIDs.LTW] = "LTW/制革匠",
 
-            [JobIDs.MCH] = "MCH",
-            [JobIDs.MIN] = "MIN",
-            [JobIDs.MNK] = "MNK",
+            [JobIDs.MCH] = "MCH/机工士",
+            [JobIDs.MIN] = "MIN/采矿工",
+            [JobIDs.MNK] = "MNK/武僧",
 
-            [JobIDs.NIN] = "NIN",
+            [JobIDs.NIN] = "NIN/忍者",
 
-            [JobIDs.PCT] = "PCT",
-            [JobIDs.PGL] = "PGL",
+            [JobIDs.PCT] = "PCT/ 绘灵法师",
+            [JobIDs.PGL] = "PGL/格斗家",
 
-            [JobIDs.RDM] = "RDM",
-            [JobIDs.RPR] = "RPR",
-            [JobIDs.ROG] = "ROG",
+            [JobIDs.RDM] = "RDM/赤魔法师",
+            [JobIDs.RPR] = "RPR/钐镰客",
+            [JobIDs.ROG] = "ROG/双剑师",
 
-            [JobIDs.SAM] = "SAM",
-            [JobIDs.SCH] = "SCH",
-            [JobIDs.SGE] = "SGE",
-            [JobIDs.SMN] = "SMN",
+            [JobIDs.SAM] = "SAM/武士",
+            [JobIDs.SCH] = "SCH/学者",
+            [JobIDs.SGE] = "SGE/贤者",
+            [JobIDs.SMN] = "SMN/召唤师",
 
-            [JobIDs.THM] = "THM",
+            [JobIDs.THM] = "THM/咒术师",
 
-            [JobIDs.VPR] = "VPR",
+            [JobIDs.VPR] = "VPR/蝰蛇战士",
 
-            [JobIDs.WVR] = "WVR",
+            [JobIDs.WVR] = "WVR/裁衣匠",
 
-            [JobIDs.WHM] = "WHM",
+            [JobIDs.WHM] = "WHM/白魔法师",
         };
     }
 
