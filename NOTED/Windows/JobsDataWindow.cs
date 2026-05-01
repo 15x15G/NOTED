@@ -25,7 +25,7 @@ namespace NOTED.Windows
                 | ImGuiWindowFlags.NoResize
                 | ImGuiWindowFlags.NoScrollWithMouse;
 
-            Size = new Vector2(710, 360);
+            Size = new Vector2(860, 360);
         }
 
         public override void OnOpen()
@@ -87,7 +87,7 @@ namespace NOTED.Windows
                     cursorPos.Y += 30 * _scale;
                 }
 
-                cursorPos.X += 100 * _scale;
+                cursorPos.X += 120 * _scale;
                 cursorPos.Y = originalPos.Y;
             }
 

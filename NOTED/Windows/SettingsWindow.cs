@@ -87,7 +87,7 @@ namespace NOTED.Windows
             // settings
             if (ImGui.BeginTabItem("Settings##NOTED_General"))
             {
-                Size = new Vector2(300, 300);
+                Size = new Vector2(300, 360);
                 DrawSettingsTab();
                 ImGui.EndTabItem();
             }
@@ -95,7 +95,7 @@ namespace NOTED.Windows
             // keybinds
             if (ImGui.BeginTabItem("Keybinds##NOTED_Keybinds"))
             {
-                Size = new Vector2(300, 300);
+                Size = new Vector2(300, 360);
                 DrawKeybindsTab();
                 ImGui.EndTabItem();
             }
